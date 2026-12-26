@@ -25,6 +25,10 @@ Electron desktop email client. TypeScript, React, Tailwind v4, pnpm.
 - User actions apply locally first, then queue in `actions`; `archive`/`trash` wait for the undo window.
 - Mail HTML is sanitized (DOMPurify) and shown in a sandboxed iframe without scripts.
 
+## Roadmap
+
+Read `roadmap.md` before starting work. In the pull request that finishes a task, move it to Done with the date and PR link. Don't set epics, sprint dates or priorities yourself; write a `**Question:**` for the owner.
+
 ## Commands
 
 - `pnpm test` (vitest: core + IMAP integration against hoodiecrow-imap)
